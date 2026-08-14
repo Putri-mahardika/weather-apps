@@ -1,5 +1,5 @@
 {
-  "name": "magic-patterns-vite-template",
+  "name": "weather-apps",
   "version": "0.0.1",
   "private": true,
   "type": "module",
@@ -30,6 +30,6 @@
     "postcss": "latest",
     "tailwindcss": "3.4.17",
     "typescript": "^5.5.4",
-    "vite": "^8.2.1"
+    "vite": "^5.4.11"
   }
 }
